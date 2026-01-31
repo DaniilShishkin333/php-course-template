@@ -1,3 +1,3 @@
 <?
-include_once './lab9/index.php'
+include_once './lab9/main.php'
 ?>
