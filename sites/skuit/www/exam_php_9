@@ -1,0 +1,41 @@
+<?php
+$movie = "avatar";
+$movie = strtoupper($movie);
+
+
+$age = 15;
+if ($age < 16) {
+    echo "Доступ разрешен";
+    } else {
+    echo "Доступ запрещен";
+}
+
+$tickets = [10, 20, 15];
+$price = 0;
+foreach ($tickets as $ticket) {
+    $prices = $price + $ticket;
+}
+
+echo "Всего билетов продано: $prices";
+
+$hasTicket = true;
+if($hasTicket)
+{
+    echo "Билет есть";
+} else {
+    echo "Билета нет";
+}
+
+function canWatch(int $age): bool
+{
+    $ages = false;
+    if($age < 16) {
+        $ages = true;
+    }
+
+    return $ages;
+}
+
+$a = canWatch(18);
+echo($a);
+?>
